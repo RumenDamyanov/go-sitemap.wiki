@@ -297,8 +297,8 @@ for i := 0; i < 100000; i++ {
 
 ## Need Help?
 
-- Check the [Basic Usage](Basic-Usage.md) guide for more examples
-- See [Advanced Usage](Advanced-Usage.md) for complex scenarios
+- Check the [Basic Usage](Basic-Usage) guide for more examples
+- See [Advanced Usage](Advanced-Usage) for complex scenarios
 - Visit the [GitHub Issues](https://github.com/rumendamyanov/go-sitemap/issues) for community support
-- Read the [Contributing Guide](../CONTRIBUTING.md) to help improve the project
+- Read the [Contributing Guide](../blog/master/CONTRIBUTING) to help improve the project
 
